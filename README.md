@@ -1,6 +1,6 @@
 # Organization and License Management System
 
-A multi-tenant SaaS platform for managing organizations, user memberships, and license subscriptions with role-based access control.
+A mock SaaS platform backend for managing organizations, user memberships, and license subscriptions with role-based access control.
 
 ## Table of Contents
 
